@@ -37,8 +37,8 @@ Proyek ini berfokus pada **SDGs Tujuan 1: Tanpa Kemiskinan (*No Poverty*)**, khu
 
 | No. | Nama Lengkap | NIM | Peran dalam Proyek |
 | :---: | :--- | :---: | :--- |
-| 1 | Khalisha Lidya Paramitha | K1D025010 | `Membuat 4 visualisasi menggunakan kode R dan melakukan uji normalitas,uji Kruskal wallis, dan uji uji lainnya pada R` |
-| 2 | Danish Prasetya | K1D025011 | `[Isi Peran / Tugas]` |
+| 1 | Khalisha Lidya Paramitha | K1D025010 | `[Isi Peran / Tugas]` |
+| 2 | Danish Prasetya | K1D025011 | `[Membuat 4 visualisasi menggunakan kode R dan melakukan uji normalitas,uji Kruskal wallis, dan uji uji lainnya pada R]` |
 | 3 | Violeta Maharani Putri | K1D025012 | `[Isi Peran / Tugas]` |
 | 4 | Oktaviana Ramadhani | K1D025019 | `[Isi Peran / Tugas]` |
 | 5 | Rizky Aulia Putri | K1D025029 | `[Isi Peran / Tugas]` |
