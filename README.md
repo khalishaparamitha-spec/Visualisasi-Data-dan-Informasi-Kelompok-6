@@ -52,10 +52,11 @@ Proyek ini berfokus pada **SDGs Tujuan 1: Tanpa Kemiskinan (*No Poverty*)**, khu
 ├── Dataset_Projek.xlsx                        
 ├── File kode R
     ├── projek visdat final.R                  
-├── README.md                                  
-├── Laporan_Projek_Visdat_SDG1.pdf             
-├── Presentasi_SDG1_Kelompok6.pptx             
-├── Poster_Infografis_SDG1_A3.pdf              
+├── README.md
+├── docs                                
+    ├── Laporan_Projek_Visdat_SDG1.pdf             
+    ├── Presentasi_SDG1_Kelompok6.pptx             
+    ├── Poster_Infografis_SDG1_A3.pdf              
 │
 ├── data_raw/                                  
 ├── data_clean/                                
