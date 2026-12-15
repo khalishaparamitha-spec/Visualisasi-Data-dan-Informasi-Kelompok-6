@@ -49,20 +49,18 @@ Proyek ini berfokus pada **SDGs Tujuan 1: Tanpa Kemiskinan (*No Poverty*)**, khu
 
 ```text
 .
-├── Dataset_Projek.xlsx                        # Dataset BPS 38 provinsi (sheet: Data_38_Provinsi)
-├── projek visdat final.R                      # Skrip R (cleaning, uji statistik, & 4 grafik ggplot2)
-├── README.md                                  # Dokumentasi repositori proyek
-├── Laporan_Projek_Visdat_SDG1.pdf             # Laporan akhir proyek
-├── Presentasi_SDG1_Kelompok6.pptx             # Salindia presentasi proyek
-├── Poster_Infografis_SDG1_A3.pdf              # Poster infografis ukuran A3
+├── Dataset_Projek.xlsx                        
+├── File kode R
+    ├── projek visdat final.R                  
+├── README.md                                  
+├── Laporan_Projek_Visdat_SDG1.pdf             
+├── Presentasi_SDG1_Kelompok6.pptx             
+├── Poster_Infografis_SDG1_A3.pdf              
 │
-├── data_raw/                                  # Otomatis dibuat: cache batas peta GADM 4.1
-├── data_clean/                                # Otomatis dibuat: dataset bersih (CSV)
+├── data_raw/                                  
+├── data_clean/                                
 │   └── dataset_sdg1_2026_bersih.csv
-└── output/                                    # Otomatis dibuat: tabel hasil & 4 visualisasi (PNG)
-    ├── tabel_deskriptif.csv
-    ├── tabel_per_gugus_pulau.csv
-    ├── ringkasan_uji_statistik.csv
+└── output/                                    
     ├── visualisasi_1_peta_kemiskinan.png
     ├── visualisasi_2_boxplot_gk_makanan.png
     ├── visualisasi_3_histogram_gk_pulau.png
