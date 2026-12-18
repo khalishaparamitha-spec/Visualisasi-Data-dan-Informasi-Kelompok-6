@@ -41,7 +41,7 @@ Proyek ini berfokus pada **SDGs Tujuan 1: Tanpa Kemiskinan (*No Poverty*)**, khu
 | 2 | Danish Prasetya | K1D025011 | `[Menyusun seluruh kode R. Membuat 4 visualisasi menggunakan kode R dan melakukan uji normalitas,uji Kruskal wallis, dan uji uji lainnya pada R, membantu membuat slide presentasi yang digunakan saat uas, dan merapikan struktur pada Github dan menambahkan Readme.md.]` |
 | 3 | Violeta Maharani Putri | K1D025012 | `[Isi Peran / Tugas]` |
 | 4 | Oktaviana Ramadhani | K1D025019 | `[Menentukan jenis grafik yang sesuai dengan karakteristik data, membantu membuat visualisasi menggunakan R, menyusun laporan Bab 3 bagian Metode Visualisasi, Bab 4 bagian hasil Visualisasi dan yang lainnya, serta membantu menyusun slide presentasi. ]` |
-| 5 | Rizky Aulia Putri | K1D025029 | `[Isi Peran / Tugas]` |
+| 5 | Rizky Aulia Putri | K1D025029 | `[Menentukan jenis grafik yang sesuai dengan karakteristik data, membantu membuat visualisasi menggunakan R, menyusun laporan Bab 3 bagian Metode Visualisasi, Bab 4 bagian hasil Visualisasi dan yang lainnya, serta membantu menyusun slide presentasi.]` |
 
 ---
 
